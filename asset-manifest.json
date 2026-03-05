@@ -1,18 +1,18 @@
 {
   "files": {
     "main.css": "/WordPress-Portfolio-Websites/static/css/main.e1d3b5fb.css",
-    "main.js": "/WordPress-Portfolio-Websites/static/js/main.22b6d319.js",
-    "static/js/453.9e328cd7.chunk.js": "/WordPress-Portfolio-Websites/static/js/453.9e328cd7.chunk.js",
+    "main.js": "/WordPress-Portfolio-Websites/static/js/main.0e85f978.js",
+    "static/js/453.99aa8d1c.chunk.js": "/WordPress-Portfolio-Websites/static/js/453.99aa8d1c.chunk.js",
     "static/media/img3.jpg": "/WordPress-Portfolio-Websites/static/media/img3.a487bbb2492e99fbd9ff.jpg",
     "static/media/img1.jpg": "/WordPress-Portfolio-Websites/static/media/img1.9705019f3e3de3706914.jpg",
     "static/media/img2.jpg": "/WordPress-Portfolio-Websites/static/media/img2.f4a5c02e2d3856de050a.jpg",
     "index.html": "/WordPress-Portfolio-Websites/index.html",
     "main.e1d3b5fb.css.map": "/WordPress-Portfolio-Websites/static/css/main.e1d3b5fb.css.map",
-    "main.22b6d319.js.map": "/WordPress-Portfolio-Websites/static/js/main.22b6d319.js.map",
-    "453.9e328cd7.chunk.js.map": "/WordPress-Portfolio-Websites/static/js/453.9e328cd7.chunk.js.map"
+    "main.0e85f978.js.map": "/WordPress-Portfolio-Websites/static/js/main.0e85f978.js.map",
+    "453.99aa8d1c.chunk.js.map": "/WordPress-Portfolio-Websites/static/js/453.99aa8d1c.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e1d3b5fb.css",
-    "static/js/main.22b6d319.js"
+    "static/js/main.0e85f978.js"
   ]
 }
