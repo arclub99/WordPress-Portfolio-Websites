@@ -10,18 +10,19 @@ const Home = () => {
     <div className="course-grid">
       <CourseCard
         image={img1}
-        title="কনটেন্ট রাইটিং কোর্স"
-        link="/course1"
+        title="Muenchpn Marathon"
+        link="https://www.muenchenmarathon.de/"
       />
       <CourseCard
         image={img2}
-        title="কনটেন্ট রাইটিং এর হাতেখড়ি"
-        link="/course2"
+        title="Kikenokivabe"
+        link="https://kikenokivabe.com/"
+         
       />
       <CourseCard
         image={img3}
-        title="AI দক্ষতা"
-        link="/course3"
+        title="services.creativite.quebec"
+        link="https://services.creativite.quebec/"
       />
     </div>
   );

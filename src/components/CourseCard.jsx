@@ -2,10 +2,12 @@ import React from "react";
 
 const CourseCard = ({ image, title, link }) => {
   return (
-    <a href={link} className="course-card">
-      <img src={image} alt={title} />
-      <h3 className="course-title">{title}</h3>
-    </a>
+    <div className="course-card">
+      <a href={link} target="_blank" rel="noopener noreferrer">
+        <img src={image} alt={title} />
+        <h2>{title}</h2>
+      </a>
+    </div>
   );
 };
 
