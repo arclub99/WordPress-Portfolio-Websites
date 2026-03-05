@@ -1,0 +1,34 @@
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.course-card {
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.course-card:hover {
+  transform: translateY(-5px);
+}
+
+.course-title {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 18px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+}
